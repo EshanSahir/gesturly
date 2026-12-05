@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use Gesturly in research or a product, please cite it as below."
+title: Gesturly
+abstract: "Hands-free desktop control for Windows using MediaPipe hand tracking, coarse eye pointing and fully offline dictation."
+version: 0.1.0
+date-released: 2026-12-05
+license: GPL-3.0-only
+repository-code: "https://github.com/EshanSahir/gesturly"
+type: software
+authors:
+  - family-names: Sahir
+    given-names: Eshan
+    alias: EshanSahir
+keywords:
+  - gesture control
+  - hand tracking
+  - MediaPipe
+  - eye tracking
+  - speech recognition
+  - accessibility
+  - Windows
+  - PyQt6

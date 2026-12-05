@@ -1,0 +1,65 @@
+name: Bug report
+description: Something does not work the way it should.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Please redact personal paths from logs before attaching them.
+  - type: input
+    id: version
+    attributes:
+      label: Gesturly version
+      placeholder: "0.1.0 (About tab)"
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: How are you running Gesturly?
+      options:
+        - Release ZIP (Gesturly.exe)
+        - From source (python run_gesturly.py)
+        - Built locally with build.py
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version and build
+      placeholder: "Windows 11 23H2 (22631.4317)"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Wake Gesturly with a triple clap
+        2. Point at ...
+        3. Pinch ...
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs
+      description: Paste lines from %LOCALAPPDATA%\Gesturly\logs\gesturly.log (redact personal paths).
+      render: text
+    validations:
+      required: false
+  - type: input
+    id: hardware
+    attributes:
+      label: Camera / GPU
+      placeholder: "Logitech C920, RTX 3060, 1920×1080 @ 100%"
+    validations:
+      required: false
